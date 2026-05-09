@@ -1,0 +1,36 @@
+# Visual Studio user/workspace files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+Debug/
+Release/
+x64/
+x86/
+
+# Generated reports and report-building artifacts
+report/
+scripts/
+tmp_render/
+*.docx
+*.pdf
+*.png
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*
+
+# Local database files
+*.mdf
+*.ldf
+
+# OS metadata
+Thumbs.db
+Desktop.ini
